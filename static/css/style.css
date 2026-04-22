@@ -1,0 +1,19 @@
+/* Simple styles for TP INF232 Flask app */
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: #f5f7fb; color: #222; margin: 0; padding: 0; }
+.container { max-width: 900px; margin: 24px auto; background: #fff; padding: 20px 28px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border-radius: 8px; }
+.site-header { background: linear-gradient(90deg,#4f46e5,#06b6d4); color: white; padding: 14px 18px; border-radius: 6px; margin-bottom: 16px; }
+.site-header h1 { margin: 0; font-size: 1.25rem; }
+.data-form, .predict-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: center; margin-bottom: 16px; }
+.data-form .form-row { grid-column: span 2; }
+label { display: block; font-size: 0.95rem; }
+input[type="number"] { width: 100%; padding: 8px 10px; margin-top: 6px; border: 1px solid #d1d5db; border-radius: 6px; }
+.btn, button.btn { background: #2563eb; color: white; border: none; padding: 10px 14px; border-radius: 6px; cursor: pointer; }
+.btn:hover, button.btn:hover { background: #1e40af; }
+.table-wrapper { overflow-x: auto; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e6e9ef; }
+th { background: #f3f4f6; }
+.coeffs { font-size: 0.95rem; color: #374151; }
+.result { font-size: 1.1rem; margin: 12px 0; }
+footer { margin-top: 18px; font-size: 0.9rem; color: #6b7280; }
+@media (max-width: 640px) { .data-form, .predict-form { grid-template-columns: 1fr; } .data-form .form-row { grid-column: auto; } }
