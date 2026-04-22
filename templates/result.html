@@ -2,12 +2,19 @@
 <html>
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Résultat de prédiction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   </head>
   <body>
-    <h1>Prédiction</h1>
-    <p>Pour âge={{ age }}, heures={{ hours }}, note estimée = {{ prediction|round(2) }}</p>
-    <p>Coefficients: b0={{ coeffs[0]|round(3) }}, b_age={{ coeffs[1]|round(3) }}, b_hours={{ coeffs[2]|round(3) }}</p>
-    <p><a href="/">Retour</a></p>
+    <div class="container">
+      <header class="site-header"><h1>Prédiction</h1></header>
+      <main>
+        <p class="result">Pour âge={{ age }}, heures={{ hours }}, note estimée = <strong>{{ prediction|round(2) }}</strong></p>
+        <p class="coeffs">Coefficients: b0={{ coeffs[0]|round(3) }}, b_age={{ coeffs[1]|round(3) }}, b_hours={{ coeffs[2]|round(3) }}</p>
+        <p><a class="btn" href="/">Retour</a></p>
+      </main>
+      <footer><p>TP INF232 - Flask app</p></footer>
+    </div>
   </body>
 </html>
