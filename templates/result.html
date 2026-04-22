@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Résultat de prédiction</title>
+  </head>
+  <body>
+    <h1>Prédiction</h1>
+    <p>Pour âge={{ age }}, heures={{ hours }}, note estimée = {{ prediction|round(2) }}</p>
+    <p>Coefficients: b0={{ coeffs[0]|round(3) }}, b_age={{ coeffs[1]|round(3) }}, b_hours={{ coeffs[2]|round(3) }}</p>
+    <p><a href="/">Retour</a></p>
+  </body>
+</html>
